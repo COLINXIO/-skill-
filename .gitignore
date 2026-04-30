@@ -1,0 +1,21 @@
+# Pipeline 运行时输出
+全流程_*/
+output/
+*.txt.bak
+
+# 用户输入备份
+00_剧本原文.txt
+00_人物小传.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# 日志
+*.log
