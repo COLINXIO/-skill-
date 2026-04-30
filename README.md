@@ -47,16 +47,16 @@
 #### macOS / Linux
 
 ```bash
-git clone https://github.com/COLINXIO/-skill-.git
-cd ./-skill-
+git clone https://github.com/COLINXIO/aigc-storyboard-pipeline-SKILL.git
+cd aigc-storyboard-pipeline-SKILL
 bash install.sh
 ```
 
 #### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/COLINXIO/-skill-.git
-cd ./-skill-
+git clone https://github.com/COLINXIO/aigc-storyboard-pipeline-SKILL.git
+cd aigc-storyboard-pipeline-SKILL
 pwsh ./install.ps1
 ```
 
